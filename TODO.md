@@ -11,10 +11,13 @@
 - [x] Lưu shortlist tạm thời trong workspace phiên hiện tại và có toast xác nhận thao tác.
 - [x] AI agent endpoint `/api/ai/coach` dùng LLM để đưa ra hướng MVP, 3 hành động hôm nay và rủi ro scope.
 - [x] Link tới trang chính thức của Zyrelyx và QNX được gắn trực tiếp trong sản phẩm.
+- [x] README, Devpost write-up draft, demo script và architecture note đã được chuẩn bị trong `submission/`.
+- [x] Mã nguồn đã được chuyển và xác minh trên GitHub: `https://github.com/anucanh/anucanh`.
 
 ## Remaining before submission
 
-- [ ] Kết nối repo GitHub công khai sau khi Ducc đăng nhập/ủy quyền GitHub.
-- [ ] Deploy public URL và kiểm tra demo trên thiết bị thật.
+- [ ] Publish live demo from the project Dashboard (the WebDev publish API is unavailable while GitHub is canonical).
 - [ ] Quay video walkthrough dưới 3 phút.
-- [ ] Hoàn thiện Devpost write-up và xác nhận gửi bài.
+- [ ] Dán public demo URL và YouTube URL vào `submission/DEVPOST_WRITEUP.md`.
+- [ ] Đăng nhập/tạo tài khoản Devpost và hoàn thiện form.
+- [ ] Kiểm tra lại eligibility, rules và xác nhận gửi bài dự thi.
